@@ -54,12 +54,6 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 | **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image ingestion, exact Cohen & Fleiss kappa receipts, live browser app at https://conductscience-foundation.github.io/conducttraining/ |
 | **ref-audit**<br>https://github.com/ConductScience-Foundation/ref-audit | Manuscript citation, hallucinated-DOI & retraction auditor (`0.1.0`) | MIT | 0 runtime dependencies, parses `.bib`/`.tex`/`.md`/`.docx` natively, queries Crossref + OpenAlex + PubMed, live browser checker at https://conductscience-foundation.github.io/ref-audit/ |
 
-### 3. Reproducible Scientific Method Packets
-
-| Repository | Role | License | Highlights |
-| --- | --- | --- | --- |
-| **artemis-ii-conductsignal-submission**<br>https://github.com/ConductScience-Foundation/artemis-ii-conductsignal-submission | ConductSignal Artemis II public methodology packet (`0.3.0`) | Open | Reference-anchored N-of-1 longitudinal atlas with seeded percentile bootstraps, permutation change-point tests, and runnable public-proxy demos (review page: https://conductsignal.com/artemis) |
-
 ---
 
 ## Ecosystem Links
@@ -70,7 +64,6 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 | **ConductScience Open Research** | https://conductscience.org | Open publishing, reproducible code and data library, and research infrastructure |
 | **ConductScience** | https://conductscience.com | Scientific instrumentation, behavioral software, and research engineering partner |
 | **ShareScore Live Platform** | https://sharescore.org | Scored scientific datasets, S-Index researcher profiles, and public API (https://api.sharescore.org/docs) |
-| **ConductSignal Artemis II** | https://conductsignal.com/artemis | Public longitudinal methodology review page |
 | **Principal Author** | https://github.com/ShuhanCS | Shuhan He, founder of ConductScience (ORCID: https://orcid.org/0000-0002-9902-5077) |
 
 ---

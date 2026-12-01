@@ -7,8 +7,9 @@ For questions, bug reports, or feature requests specific to a project, please op
 - **SHARE Framework (Python scorer):** https://github.com/ConductScience-Foundation/share-framework/issues
 - **SHARE Implementation (pipeline & validation):** https://github.com/ConductScience-Foundation/share-implementation/issues
 - **SHARE Pledges (repository capability registry):** https://github.com/ConductScience-Foundation/share-pledges/issues
+- **share-check (pre-deposit dataset linter):** https://github.com/ConductScience-Foundation/share-check/issues
 - **ConductTraining (`ctrain`):** https://github.com/ConductScience-Foundation/conducttraining/issues
-- **Artemis II Public Demo:** https://github.com/ConductScience-Foundation/artemis-ii-conductsignal-submission/issues
+- **ref-audit (citation & retraction auditor):** https://github.com/ConductScience-Foundation/ref-audit/issues
 
 ## Documentation & Live Platforms
 
