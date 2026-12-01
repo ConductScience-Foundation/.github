@@ -1,0 +1,96 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-light.svg">
+    <img alt="ConductScience Foundation — Open Science Infrastructure and Reproducible AI" src="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>SUPPORTED BY &amp; CREATED WITH</sub>
+  <br/><br/>
+  <a href="https://conductscience.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/cs-badge-dark.svg">
+      <img alt="ConductScience" src="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/cs-badge-light.svg" height="40" align="middle">
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/ShuhanCS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/shuhancs-badge-dark.svg">
+      <img alt="Shuhan He (@ShuhanCS)" src="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/shuhancs-badge-light.svg" height="40" align="middle">
+    </picture>
+  </a>
+</p>
+
+---
+
+## What We Build
+
+**ConductScience Foundation** publishes open scientific standards, reproducible reference implementations, and zero-friction research tools developed alongside **ConductScience** (https://conductscience.com) and **Shuhan He** (https://github.com/ShuhanCS).
+
+Every repository in this organization ships with deterministic tests, explicit versioned contracts, cryptographic SHA-256 verification where applicable, and permissive OSI-approved licenses (MIT or Apache-2.0).
+
+---
+
+## Flagship Open-Source Projects
+
+### 1. SHARE — Open Scientific Data Sharing Quality Standard
+
+Built for transparent, reproducible evaluation of scientific datasets across public repositories, powering the open methodology behind https://sharescore.org.
+
+| Repository | Role | License | Highlights |
+| --- | --- | --- | --- |
+| **share-framework**<br>https://github.com/ConductScience-Foundation/share-framework | Core Python scoring library (`0.3.0`) | Apache-2.0 | 25 deposit-time signals across 5 buckets (`S, H, A, R, E`), strict 6-state semantics, canonical SHA-256 result contracts, zero outcome contamination |
+| **share-implementation**<br>https://github.com/ConductScience-Foundation/share-implementation | Reference scoring & validation pipeline (`0.4.0`) | Apache-2.0 | Streaming shard runner, resumable byte-offset checkpoints, strict OpenAIRE & repository adapters, 223 automated verification tests |
+| **share-pledges**<br>https://github.com/ConductScience-Foundation/share-pledges | Open repository capability registry (`0.6.0`) | MIT | Machine-readable capability pledges for 11 major repositories (Zenodo, Dryad, EDI, OSF, OpenNeuro, GEO, NASA, ClinicalTrials.gov, SRA, OpenAIRE, Figshare) |
+
+### 2. ConductTraining (`ctrain`) — Zero-Docker Active Dataset Distillation
+
+| Repository | Role | License | Highlights |
+| --- | --- | --- | --- |
+| **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image folder ingestion, blind multi-LLM juries, zero-leakage group splits, exact Cohen's & Fleiss' kappa with Wilson 95% CIs, standalone static browser app |
+
+### 3. Reproducible Scientific Method Packets
+
+| Repository | Role | License | Highlights |
+| --- | --- | --- | --- |
+| **artemis-ii-conductsignal-submission**<br>https://github.com/ConductScience-Foundation/artemis-ii-conductsignal-submission | ConductSignal Artemis II public methodology packet (`0.3.0`) | Open | Reference-anchored N-of-1 longitudinal atlas with seeded percentile bootstraps, permutation change-point tests, and runnable public-proxy demos (review page: https://conductsignal.com/artemis) |
+
+---
+
+## Ecosystem Links
+
+| Surface | URL | Purpose |
+| --- | --- | --- |
+| **ConductScience Foundation** | https://conductsciencefoundation.org | Foundation overview, school research apparatus program, and open science initiatives |
+| **ConductScience Open Research** | https://conductscience.org | Open publishing, reproducible code and data library, and research infrastructure |
+| **ConductScience** | https://conductscience.com | Scientific instrumentation, behavioral software, and research engineering partner |
+| **ShareScore Live Platform** | https://sharescore.org | Scored scientific datasets, S-Index researcher profiles, and public API (https://api.sharescore.org/docs) |
+| **ConductSignal Artemis II** | https://conductsignal.com/artemis | Public longitudinal methodology review page |
+| **Principal Author** | https://github.com/ShuhanCS | Shuhan He, founder of ConductScience (ORCID: https://orcid.org/0000-0002-9902-5077) |
+
+---
+
+## Engineering Standards
+
+Repositories maintained under https://github.com/ConductScience-Foundation follow shared reliability rules:
+
+- **Reproducibility first:** pinned contract schemas, deterministic random seeds, and SHA-256 verification digests for scored outputs and model/data manifests.
+- **Zero-leakage hygiene:** automated secret and local-path checks run on every pull request alongside full unit test suites.
+- **Honest scope and limitations:** every repository documents both what it supports and what it intentionally leaves out of scope.
+- **Citable software:** `CITATION.cff` metadata and semantic release tags (`vMAJOR.MINOR.PATCH`) so researchers can cite exact software versions in manuscripts.
+
+---
+
+## Get Involved
+
+- **Submit a repository pledge:** Data repository maintainers can open a pull request on https://github.com/ConductScience-Foundation/share-pledges to register or update signal coverage.
+- **Report bugs or request features:** Open an issue in the specific repository rather than sending email so the community benefits from the discussion.
+- **Contribute code or benchmarks:** Read our organization-wide [Contributing Guide](https://github.com/ConductScience-Foundation/.github/blob/main/CONTRIBUTING.md), [Code of Conduct](https://github.com/ConductScience-Foundation/.github/blob/main/CODE_OF_CONDUCT.md), and [Security Policy](https://github.com/ConductScience-Foundation/.github/blob/main/SECURITY.md).
+- **Institutional inquiries:** `foundation@conductscience.com`
+
+---
+
+<sub>Open-source software and standards maintained by ConductScience Foundation, attributed to ConductScience (https://conductscience.com) and Shuhan He (https://github.com/ShuhanCS).</sub>

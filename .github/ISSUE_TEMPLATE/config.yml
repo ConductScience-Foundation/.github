@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ConductScience Foundation Website
+    url: https://conductsciencefoundation.org
+    about: Organization overview and open science programs.
+  - name: ShareScore Live Platform
+    url: https://sharescore.org
+    about: Explore scored scientific datasets, S-Index profiles, and API documentation.
+  - name: ConductScience Open Research
+    url: https://conductscience.org
+    about: Reproducible code, open data, and research publications.
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/ConductScience-Foundation/.github/blob/main/SECURITY.md
+    about: Please report security issues privately rather than in public issues.
