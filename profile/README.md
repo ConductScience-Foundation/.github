@@ -45,12 +45,14 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 | **share-framework**<br>https://github.com/ConductScience-Foundation/share-framework | Core Python scoring library (`0.3.0`) | Apache-2.0 | 25 deposit-time signals across 5 buckets (`S, H, A, R, E`), strict 6-state semantics, canonical SHA-256 result contracts, zero outcome contamination |
 | **share-implementation**<br>https://github.com/ConductScience-Foundation/share-implementation | Reference scoring & validation pipeline (`0.5.0`) | Apache-2.0 | Streaming shard runner, repository-native Tier-1 rich scorer, resumable byte-offset checkpoints, 229 automated verification tests |
 | **share-pledges**<br>https://github.com/ConductScience-Foundation/share-pledges | Open repository capability registry (`0.7.0`) | MIT / CC0 | Machine-readable capability pledges for 11 major repositories plus the CCDI Data Catalog collection pledge |
+| **share-check**<br>https://github.com/ConductScience-Foundation/share-check | Pre-deposit dataset linter, GitHub Action & zero-upload browser app (`0.1.0`) | MIT | 0 runtime dependencies, instant local SHARE 2.0 score (`0-100`), SHA-256 `datapackage.json` scaffolding, live demo at https://conductscience-foundation.github.io/share-check/ |
 
-### 2. ConductTraining (`ctrain`) — Zero-Docker Active Dataset Distillation
+### 2. Reproducible Research & AI Developer Tools
 
 | Repository | Role | License | Highlights |
 | --- | --- | --- | --- |
-| **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image folder ingestion, blind multi-LLM juries, zero-leakage group splits, exact Cohen's & Fleiss' kappa with Wilson 95% CIs, standalone static browser app |
+| **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image ingestion, exact Cohen & Fleiss kappa receipts, live browser app at https://conductscience-foundation.github.io/conducttraining/ |
+| **ref-audit**<br>https://github.com/ConductScience-Foundation/ref-audit | Manuscript citation, hallucinated-DOI & retraction auditor (`0.1.0`) | MIT | 0 runtime dependencies, parses `.bib`/`.tex`/`.md`/`.docx` natively, queries Crossref + OpenAlex + PubMed, live browser checker at https://conductscience-foundation.github.io/ref-audit/ |
 
 ### 3. Reproducible Scientific Method Packets
 
