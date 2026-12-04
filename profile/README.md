@@ -42,7 +42,6 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 | Repository | Role | License | Highlights |
 | --- | --- | --- | --- |
 | **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image ingestion, exact Cohen & Fleiss kappa receipts, live browser app at https://conductscience-foundation.github.io/conducttraining/ |
-| **ref-audit**<br>https://github.com/ConductScience-Foundation/ref-audit | Manuscript citation, hallucinated-DOI & retraction auditor (`0.1.0`) | MIT | 0 runtime dependencies, parses `.bib`/`.tex`/`.md`/`.docx` natively, queries Crossref + OpenAlex + PubMed, live browser checker at https://conductscience-foundation.github.io/ref-audit/ |
 
 ---
 
