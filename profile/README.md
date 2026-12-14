@@ -43,13 +43,21 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 | --- | --- | --- | --- |
 | **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image ingestion, exact Cohen & Fleiss kappa receipts, live browser app at https://conductscience-foundation.github.io/conducttraining/ |
 
+### 3. Advance Program — High School Research Protocols & Grants
+
+Grant-in-kind behavioral research apparatus (Y-mazes) and no-cost research software licenses (including ConductCognition Academic Research licenses provided at no cost by ConductScience, Inc.) for US secondary school science research and AP Research courses. Apply at https://conductsciencefoundation.org/advance.
+
+| Repository | Role | License | Highlights |
+| --- | --- | --- | --- |
+| **advance-protocols**<br>https://github.com/ConductScience-Foundation/advance-protocols | Open high school study protocols, Stroop analyzer & anonymized award ledger (`0.1.0`) | MIT / CC-BY-4.0 | Zero-dependency Python Stroop trial analyzer (`analysis_template.py`), AP Research ethics & data-cleaning guide, invertebrate Y-maze protocol, schema-verified award ledger |
+
 ---
 
 ## Ecosystem Links
 
 | Surface | URL | Purpose |
 | --- | --- | --- |
-| **ConductScience Foundation** | https://conductsciencefoundation.org | Foundation overview, school research apparatus program, and open science initiatives |
+| **ConductScience Foundation** | https://conductsciencefoundation.org | Foundation overview, Advance Program (school research apparatus and no-cost software grants), and open science initiatives |
 | **ConductScience Open Research** | https://conductscience.org | Open publishing, reproducible code and data library, and research infrastructure |
 | **ConductScience** | https://conductscience.com | Scientific instrumentation, behavioral software, and research engineering partner |
 | **ShareScore Live Platform** | https://sharescore.org | Scored scientific datasets, S-Index researcher profiles, and public API (https://api.sharescore.org/docs) |
@@ -70,6 +78,7 @@ Repositories maintained under https://github.com/ConductScience-Foundation follo
 
 ## Get Involved
 
+- **Apply for the Advance Program:** US high school science research and AP Research teachers can apply for no-cost behavioral apparatus or research software licenses at https://conductsciencefoundation.org/advance.
 - **Submit a repository pledge:** Data repository maintainers can open a pull request on https://github.com/ConductScience-Foundation/share-pledges to register or update signal coverage.
 - **Report bugs or request features:** Open an issue in the specific repository rather than sending email so the community benefits from the discussion.
 - **Contribute code or benchmarks:** Read our organization-wide [Contributing Guide](https://github.com/ConductScience-Foundation/.github/blob/main/CONTRIBUTING.md), [Code of Conduct](https://github.com/ConductScience-Foundation/.github/blob/main/CODE_OF_CONDUCT.md), and [Security Policy](https://github.com/ConductScience-Foundation/.github/blob/main/SECURITY.md).
