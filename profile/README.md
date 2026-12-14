@@ -41,6 +41,7 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 
 | Repository | Role | License | Highlights |
 | --- | --- | --- | --- |
+| **open-research-bundle**<br>https://github.com/ConductScience-Foundation/open-research-bundle | NIH DMS 2026 & `cs-bundle.v1` CLI, GitHub Action, REDCap importer & MCP server (`0.1.0`) | MIT / CC0 | 0 runtime dependencies, local HIPAA Safe Harbor PHI gate, NIH CDE / OMOP / ARRIVE crosswalk, REDCap metadata-only DOI conversion, RPPR Section C.5.c reporter, Crossref 5.3.1 XML export, hosted hub at https://conductscience.org/dms |
 | **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image ingestion, exact Cohen & Fleiss kappa receipts, live browser app at https://conductscience-foundation.github.io/conducttraining/ |
 
 ### 3. Advance Program — High School Research Protocols & Grants
