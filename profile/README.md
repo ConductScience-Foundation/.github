@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-light.svg">
-    <img alt="ConductScience Foundation â€” Open Science Infrastructure and Reproducible AI" src="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-light.svg" width="100%">
+    <img alt="ConductScience Foundation: Open Science Infrastructure and Reproducible AI" src="https://raw.githubusercontent.com/ConductScience-Foundation/.github/main/assets/org-banner-light.svg" width="100%">
   </picture>
 </p>
 
@@ -26,7 +26,7 @@ Every repository in this organization ships with deterministic tests, explicit v
 
 ## Flagship Open-Source Projects
 
-### 1. SHARE â€” Open Scientific Data Sharing Quality Standard
+### 1. SHARE: Open Scientific Data Sharing Quality Standard
 
 Built for transparent, reproducible evaluation of scientific datasets across public repositories, powering the open methodology behind https://sharescore.org.
 
@@ -41,11 +41,11 @@ Built for transparent, reproducible evaluation of scientific datasets across pub
 
 | Repository | Role | License | Highlights |
 | --- | --- | --- | --- |
-| **lab-notebook**<br>https://github.com/ConductScience-Foundation/lab-notebook | Scientific Manuscript & Proposal Studio, .labitem.zip CLI, Multi-Kernel Figure Engine & MCP Server (`0.1.0`) | Apache-2.0 | 6-section IMRaD & Proposal studio, 600-DPI multi-kernel SVGs & Table 1, behavioral CSV importer, zero-dependency .labitem.zip SHA-256 CLI & stdio MCP server, hosted cloud sync & CiteGraph at https://conductscience.org/notebook |
+| **lab-notebook**<br>https://github.com/ConductScience-Foundation/lab-notebook | Scientific Manuscript & Proposal Studio, `.labitem.zip` CLI, Publication Figures & MCP Server (`0.1.1`) | Apache-2.0 | 6-section IMRaD & Proposal studio, 600-DPI publication figures & Table 1, behavioral CSV importer, zero-dependency `.labitem.zip` SHA-256 CLI & stdio MCP server, hosted cloud sync & ConductScience Library citation checks at https://conductscience.org/notebook |
 | **open-research-bundle**<br>https://github.com/ConductScience-Foundation/open-research-bundle | NIH DMS 2026 & `cs-bundle.v1` CLI, GitHub Action, REDCap importer & MCP server (`0.1.2`) | MIT / CC0 | 0 runtime dependencies, local HIPAA Safe Harbor PHI gate, NIH CDE / OMOP / ARRIVE crosswalk, REDCap metadata-only DOI conversion, RPPR Section C.5.c reporter, Crossref 5.3.1 XML export, hosted hub at https://conductscience.org/dms |
 | **conducttraining**<br>https://github.com/ConductScience-Foundation/conducttraining | End-to-end dataset curation, blind LLM jury, 3-second flashcard UI & Colab A100 trainer (`0.3.0`) | MIT | 1 runtime dependency (`pydantic>=2.0`), CSV/TSV/JSONL/TXT/image ingestion, exact Cohen & Fleiss kappa receipts, live browser app at https://conductscience-foundation.github.io/conducttraining/ |
 
-### 3. Advance Program â€” High School Research Protocols & Grants
+### 3. Advance Program: High School Research Protocols & Grants
 
 Grant-in-kind behavioral research apparatus (Y-mazes) and no-cost research software licenses (including ConductCognition Academic Research licenses provided at no cost by ConductScience, Inc.) for US secondary school science research and AP Research courses. Apply at https://conductsciencefoundation.org/advance.
 
